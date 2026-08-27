@@ -1,0 +1,114 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Lexend Deca", sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f2f2f2;
+}
+
+.container {
+    display: flex;
+    width: 900px;
+    max-width: 90%;
+}
+
+.card {
+    flex: 1;
+    min-height: 500px;
+    padding: 48px;
+    color: white;
+}
+
+.card img {
+    width: 64px;
+    margin-bottom: 35px;
+}
+
+.card h2 {
+    font-family: "Big Shoulders Display", sans-serif;
+    font-size: 40px;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+.card p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 70px;
+}
+
+.card button {
+    padding: 13px 28px;
+    border: 2px solid white;
+    border-radius: 25px;
+    background-color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.sedan {
+    background-color: #e38826;
+    border-radius: 10px 0 0 10px;
+}
+
+.sedan button {
+    color: #e38826;
+}
+
+.suvs {
+    background-color: #006970;
+}
+
+.suvs button {
+    color: #006970;
+}
+
+.luxury {
+    background-color: #004241;
+    border-radius: 0 10px 10px 0;
+}
+
+.luxury button {
+    color: #004241;
+}
+
+.card button:hover {
+    background-color: transparent;
+    color: white;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    body {
+        align-items: flex-start;
+        padding: 30px 20px;
+    }
+
+    .container {
+        flex-direction: column;
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .card {
+        min-height: auto;
+        padding: 45px;
+    }
+
+    .sedan {
+        border-radius: 10px 10px 0 0;
+    }
+
+    .luxury {
+        border-radius: 0 0 10px 10px;
+    }
+}

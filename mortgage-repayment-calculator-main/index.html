@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mortgage Repayment Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="calculator">
+
+        <section class="form-section">
+
+            <div class="heading">
+                <h1>Mortgage Calculator</h1>
+                <button type="button" class="clear-button">
+                    Clear All
+                </button>
+            </div>
+
+            <form id="mortgage-form">
+
+                <label for="mortgage-amount">Mortgage Amount</label>
+
+                <div class="input-group">
+                    <span>£</span>
+                    <input
+                        type="number"
+                        id="mortgage-amount"
+                        name="mortgage-amount"
+                    >
+                </div>
+
+                <div class="two-inputs">
+
+                    <div>
+                        <label for="mortgage-term">Mortgage Term</label>
+
+                        <div class="input-group">
+                            <input
+                                type="number"
+                                id="mortgage-term"
+                                name="mortgage-term"
+                            >
+                            <span>years</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="interest-rate">Interest Rate</label>
+
+                        <div class="input-group">
+                            <input
+                                type="number"
+                                id="interest-rate"
+                                name="interest-rate"
+                                step="0.01"
+                            >
+                            <span>%</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <fieldset>
+                    <legend>Mortgage Type</legend>
+
+                    <label class="radio-option">
+                        <input
+                            type="radio"
+                            name="mortgage-type"
+                            value="repayment"
+                        >
+                        Repayment
+                    </label>
+
+                    <label class="radio-option">
+                        <input
+                            type="radio"
+                            name="mortgage-type"
+                            value="interest-only"
+                        >
+                        Interest Only
+                    </label>
+                </fieldset>
+
+                <button type="submit" class="calculate-button">
+                    <img src="Assets/Images/Icon-calculator.svg" alt="">
+                    Calculate Repayments
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="results-section">
+
+            <div id="empty-results">
+
+                <img
+                    src="Assets/Images/Illustration-empty.svg"
+                    alt="Calculator illustration"
+                >
+
+                <h2>Results shown here</h2>
+
+                <p>
+                    Complete the form and click “calculate repayments”
+                    to see what your monthly repayments would be.
+                </p>
+
+            </div>
+
+            <div id="calculated-results" hidden>
+
+                <h2>Your results</h2>
+
+                <p>
+                    Your results are shown below based on the information
+                    you provided.
+                </p>
+
+                <div class="result-box">
+
+                    <p>Your monthly repayments</p>
+                    <strong id="monthly-payment">£0.00</strong>
+
+                    <hr>
+
+                    <p>Total you'll repay over the term</p>
+                    <strong id="total-payment">£0.00</strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
